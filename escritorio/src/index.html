@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src http: https:">
+  <title>Comanda Cocina</title>
+  <link rel="stylesheet" href="compartido/base.css">
+  <link rel="stylesheet" href="cocina.css">
+</head>
+<body>
+  <section id="acceso" class="acceso" hidden>
+    <form>
+      <h1 class="marca">Comanda Cocina</h1>
+      <label class="campo">Dirección del servidor<input name="servidor" required placeholder="http://localhost:3000"></label>
+      <label class="campo">Correo<input name="correo" type="email" required></label>
+      <label class="campo">Clave<input name="clave" type="password" required></label>
+      <p class="error" role="alert" hidden></p>
+      <button class="boton principal">Ingresar</button>
+    </form>
+  </section>
+  <div id="tablero" hidden>
+    <header>
+      <span class="marca">Comanda Cocina</span>
+      <span id="conexion" role="status"></span>
+      <button id="salir" class="boton">Salir</button>
+    </header>
+    <main>
+      <section data-estado="RECIBIDO"><h2>Por preparar <b></b></h2><div class="lista"></div></section>
+      <section data-estado="EN_PREPARACION"><h2>En preparación <b></b></h2><div class="lista"></div></section>
+      <section data-estado="LISTO"><h2>Listos para recoger <b></b></h2><div class="lista"></div></section>
+    </main>
+  </div>
+  <div id="impresion"></div>
+  <div id="aviso" role="status" hidden></div>
+  <script src="compartido/cliente-api.js"></script>
+  <script src="cocina.js"></script>
+</body>
+</html>

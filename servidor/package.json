@@ -1,0 +1,14 @@
+{
+  "name": "comanda-servidor",
+  "version": "1.0.0",
+  "description": "API central de Comanda (arquitectura hexagonal)",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "demo": "node --disable-warning=ExperimentalWarning src/index.js --demo",
+    "test": "node --disable-warning=ExperimentalWarning --test \"pruebas/*.test.js\""
+  },
+  "dependencies": { "express": "^4.21.2", "jsonwebtoken": "^9.0.2" }
+}

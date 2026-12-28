@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comanda | Administración</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffc82e' d='M2 1h12v14l-2-2-2 2-2-2-2 2-2-2-2 2z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/compartido/base.css">
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+  <section id="acceso" class="acceso" hidden>
+    <form id="form-acceso">
+      <h1 class="marca">Comanda</h1>
+      <p class="suave">Administración del restaurante</p>
+      <label class="campo">Correo<input name="correo" type="email" autocomplete="username" required></label>
+      <label class="campo">Clave<input name="clave" type="password" autocomplete="current-password" required></label>
+      <p class="error" role="alert" hidden></p>
+      <button class="boton principal">Ingresar</button>
+    </form>
+  </section>
+  <div id="panel" hidden>
+    <header class="barra">
+      <span class="marca">Comanda</span>
+      <nav aria-label="Secciones">
+        <a href="#resumen">Resumen</a><a href="#pedidos">Pedidos</a><a href="#menu">Menú</a><a href="#equipo">Usuarios</a>
+      </nav>
+      <span id="conexion" class="suave" role="status"></span>
+      <button id="salir" class="boton">Salir</button>
+    </header>
+    <main id="vista"></main>
+  </div>
+  <dialog id="dialogo"></dialog>
+  <div id="aviso" role="status" hidden></div>
+  <script src="/compartido/cliente-api.js"></script>
+  <script src="/panel.js"></script>
+</body>
+</html>

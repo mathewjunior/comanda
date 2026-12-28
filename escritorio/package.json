@@ -1,0 +1,22 @@
+{
+  "name": "comanda-cocina",
+  "version": "1.0.0",
+  "description": "Comanda Cocina: tablero de escritorio para preparar pedidos",
+  "author": "Equipo Comanda",
+  "main": "src/principal.js",
+  "scripts": {
+    "sincronizar": "node ../herramientas/sincronizar.js",
+    "start": "npm run sincronizar && electron .",
+    "exe": "npm run sincronizar && electron-builder --win portable --x64"
+  },
+  "devDependencies": { "electron": "^38.0.0", "electron-builder": "^26.0.0" },
+  "build": {
+    "appId": "co.edu.comanda.cocina",
+    "productName": "Comanda Cocina",
+    "files": ["src/**/*", "package.json"],
+    "directories": { "output": "../ejecutables/construccion-escritorio" },
+    "electronLanguages": ["es", "en-US"],
+    "win": { "target": "portable", "icon": "icono.png" },
+    "portable": { "artifactName": "ComandaCocina.exe" }
+  }
+}
